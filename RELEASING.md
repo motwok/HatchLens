@@ -39,7 +39,8 @@ flowchart LR
 2. The Build workflow builds the image from the pinned `golang` build image, without cache. The result
    is `FROM scratch` and contains only the static binary.
 3. The **smoke test** starts the image that is about to be pushed and checks that `/-/ready` and
-   `/metrics` answer with the right version. If it fails, there is no release and nothing is published.
+   `/metrics` answer with the right version. If it fails, there is no release, nothing is published and
+   GitHub notifies the maintainer.
    The same holds when the test coverage is below 99%.
 4. On success the image is pushed as `:X.Y.Z` and `:latest`, then the release `vX.Y.Z` is published
    with notes generated from the merged pull requests. Tag, release and image always belong to the same
