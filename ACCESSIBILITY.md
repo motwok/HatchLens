@@ -15,7 +15,7 @@ delivers its data as Prometheus metrics.
 - **Other programs:** charts and alerts are made by Prometheus or a dashboard of your choice. Please report
   barriers there to that project.
 - **Diagrams:** the documentation contains Mermaid diagrams, which screen readers may not read in a useful
-  way. If the text around a diagram does not say the same, please report it.
+  way. The text around each diagram says the same; if something is missing there, please report it.
 - **Language:** messages and documentation are in English only.
 
 ## Reporting a barrier
@@ -37,9 +37,13 @@ promised time for a fix.
 
 ## Tested environments
 
-No test with a screen reader, a braille display or keyboard-only use has been done so far, and no
-conformance with a standard such as WCAG is claimed. Reports about what works and what does not are
-welcome.
+Tested on 2026-12-22 with the screen reader NVDA 2026.3.3 on Windows 11, using the text it speaks:
+
+- Help of `hatchlens` and `hatchlens-host`, the version and the error message for an invalid configuration in
+  Windows Terminal: read out completely.
+
+No other screen reader and no braille display has been tested, and no conformance with a standard such as
+WCAG is claimed. Reports about what works and what does not are welcome.
 
 ## Contributing
 
