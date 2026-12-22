@@ -28,6 +28,7 @@ func TestHostBackend(t *testing.T) {
 	v, base := needVolume(t)
 	windows.CloseHandle(v.h)
 	windows.CloseHandle(v.hint)
+	v.h, v.hint = 0, 0 // needVolume closes them again
 	h := newHost(quiet())
 	write(t, filepath.Join(base, "a", "f"), 100000)
 	os.MkdirAll(filepath.Join(base, "d"), 0o755)
