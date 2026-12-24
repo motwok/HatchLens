@@ -42,6 +42,10 @@ Tested on 2026-12-22 with the screen reader NVDA 2026.3.3 on Windows 11, using t
 - Help of `hatchlens` and `hatchlens-host`, the version and the error message for an invalid configuration in
   Windows Terminal: read out completely.
 
+Tested on 2026-12-23 with Narrator on Windows 11, using the text it speaks:
+
+- Version and usage text of `hatchlens-host` in Windows Terminal: read out completely.
+
 No other screen reader and no braille display has been tested, and no conformance with a standard such as
 WCAG is claimed. Reports about what works and what does not are welcome.
 
